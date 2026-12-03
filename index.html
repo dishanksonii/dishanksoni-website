@@ -1808,6 +1808,106 @@ footer{background:#07090d!important;border-top-color:rgba(214,226,241,.12)!impor
  .hero,.hero::after,.hero-ambient-a,.hero-ambient-b,.hero-light-sweep,.prism-aura,.prism-rim,.case-topline::after{animation:none!important}
 }
 </style>
+
+<style id="minimal-presentation-refinement">
+/* Minimal presentation refinement: retain existing graphite, lime and blue palette. */
+:root {
+  --minimal-bg:#0b0d0f;
+  --minimal-surface:#121619;
+  --minimal-surface-raised:#171c20;
+  --minimal-border:rgba(225,230,235,.10);
+  --minimal-text:#eceef0;
+  --minimal-muted:#a2a8b0;
+  --minimal-subtle:#7e8791;
+}
+html,body { background:var(--minimal-bg)!important; color:var(--minimal-text)!important; }
+body { background:#0b0d0f!important; }
+body::before { display:none!important; }
+::selection { background:#c7f36b!important; color:#101609!important; }
+
+/* Remove the extra atmospheric layers and motion; keep the actual hero content. */
+.hero { background:#0b0d0f!important; animation:none!important; }
+.hero::before,.hero::after { display:none!important; }
+.hero-ambient,.hero-light-sweep,#hero-signal-canvas,
+.hero-orbit,.hero-orbit::before,.hero-orbit::after,
+.prism-aura,.prism-aura-one,.prism-aura-two,.prism-contact-aura,
+.prism-rim,.hero-scroll-cue { display:none!important; }
+.hero h1 { text-shadow:none!important; }
+.hero h1>span:not(.hero-word),
+.hero h1>.hero-word,
+.hero h1>span:not(.hero-word) .hero-word {
+  background:none!important; filter:none!important; animation:none!important;
+  text-shadow:none!important; font-family:inherit!important; font-style:normal!important;
+}
+.hero h1>span:not(.hero-word) .hero-word {
+  color:#c7f36b!important; -webkit-text-fill-color:#c7f36b!important;
+}
+.hero-copy { color:#b1bdca!important; }
+.hero-kicker { box-shadow:none!important; }
+.live-dot { box-shadow:none!important; }
+.hero-proofline span { transition:color .18s ease!important; }
+
+/* Keep the illustration, but simplify its panel treatment. */
+.signal-board-wrap { filter:none!important; transform:none!important; }
+.signal-board {
+  background:#121619!important; border:1px solid var(--minimal-border)!important;
+  border-radius:16px!important; box-shadow:none!important;
+}
+.float-chip { box-shadow:none!important; backdrop-filter:none!important; }
+.signal-card { box-shadow:none!important; }
+.decision-card { box-shadow:none!important; }
+
+/* Use one quiet surface treatment across the content cards. */
+.section { background:transparent!important; }
+.section-heading h2 { text-shadow:none!important; }
+.approach-card,.problem-item,.compare-card,.system-card,.deliver-card,
+.fit-card,.faq-list,.case-study-card,.contact-panel,
+.approach-note,.approach-foot,.contact-small {
+  background:var(--minimal-surface)!important;
+  border:1px solid var(--minimal-border)!important;
+  box-shadow:none!important;
+  border-radius:14px!important;
+}
+.approach-card:hover,.problem-item:hover,.compare-card:hover,
+.system-card:hover,.deliver-card:hover,.fit-card:hover,.case-study-card:hover {
+  border-color:rgba(225,230,235,.20)!important;
+  box-shadow:none!important;
+  transform:none!important;
+}
+.case-study-card { background:var(--minimal-surface)!important; }
+.case-topline { border-color:var(--minimal-border)!important; }
+.case-topline::after { display:none!important; }
+.case-result { background:rgba(255,255,255,.02)!important; }
+.case-number { text-shadow:none!important; }
+.case-detail-block { border-color:var(--minimal-border)!important; }
+
+/* Clean form controls and simple surfaces. */
+.contact-panel { background:var(--minimal-surface)!important; box-shadow:none!important; }
+.lead-form input,.lead-form select,.lead-form textarea,input,select,textarea {
+  border-radius:8px!important; box-shadow:none!important;
+}
+.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus,
+input:focus,select:focus,textarea:focus { box-shadow:none!important; }
+.btn { box-shadow:none!important; filter:none!important; }
+.btn:hover { box-shadow:none!important; filter:none!important; transform:translateY(-1px)!important; }
+.btn-ghost { box-shadow:none!important; }
+
+/* Less glass, less glow, calmer page movement. */
+.topbar,.topbar.is-scrolled {
+  backdrop-filter:none!important; -webkit-backdrop-filter:none!important;
+  box-shadow:none!important;
+}
+.brand-mark { box-shadow:none!important; }
+.footer-brand,.footer-copy,.footer-tag { text-shadow:none!important; }
+.text-link { text-shadow:none!important; }
+* { animation:none!important; }
+.approach-card,.problem-item,.compare-card,.system-card,.deliver-card,
+.fit-card,.case-study-card,.btn,.text-link {
+  transition:background-color .18s ease,border-color .18s ease,color .18s ease!important;
+}
+@media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto!important; } }
+</style>
+
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
