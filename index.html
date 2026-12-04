@@ -2689,6 +2689,133 @@ footer {
   text-shadow:none!important;
 }
 </style>
+<style id="case-studies-mobile-spacing-fix">
+/* Remove the unnecessary second divider between card header and result. */
+.case-study-card .case-result { border-top:0!important; }
+.case-study-card .case-topline { margin-bottom:0!important; }
+
+/* Compact the case-study cards on phones so results read as metrics, not empty panels. */
+@media(max-width:720px) {
+  .case-section > .container { gap:14px!important; }
+
+  .case-study-card {
+    border-radius:16px!important;
+    margin:0!important;
+  }
+  .case-topline {
+    display:flex!important;
+    flex-direction:row!important;
+    flex-wrap:wrap!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:8px 10px!important;
+    padding:15px 17px 13px!important;
+    margin:0!important;
+  }
+  .case-tag {
+    flex:1 1 190px!important;
+    min-width:0!important;
+    max-width:100%!important;
+    font-size:.61rem!important;
+    line-height:1.35!important;
+    letter-spacing:.09em!important;
+    white-space:normal!important;
+  }
+  .case-period {
+    flex:0 0 auto!important;
+    margin-left:auto!important;
+    font-size:.65rem!important;
+  }
+
+  .case-result {
+    padding:17px 17px 16px!important;
+    border-top:0!important;
+    border-bottom:1px solid rgba(214,226,241,.10)!important;
+  }
+  .case-name {
+    font-size:1.16rem!important;
+    line-height:1.22!important;
+  }
+  .case-number {
+    display:inline-flex!important;
+    align-items:center!important;
+    width:max-content!important;
+    max-width:100%!important;
+    min-height:0!important;
+    margin:12px 0 0!important;
+    padding:9px 13px!important;
+    border-radius:12px!important;
+    font-size:2.35rem!important;
+    line-height:1!important;
+  }
+  .case-metric-label {
+    margin-top:6px!important;
+    font-size:.72rem!important;
+    line-height:1.4!important;
+  }
+  .case-result p {
+    max-width:none!important;
+    margin:12px 0 0!important;
+    font-size:.78rem!important;
+    line-height:1.65!important;
+  }
+  .case-secondary {
+    display:flex!important;
+    flex-wrap:wrap!important;
+    align-items:baseline!important;
+    gap:5px 8px!important;
+    width:fit-content!important;
+    max-width:100%!important;
+    margin:11px 0 0!important;
+    padding:9px 11px!important;
+    font-size:.72rem!important;
+    line-height:1.4!important;
+  }
+  .case-secondary::before { display:none!important;content:none!important; }
+  .case-secondary strong {
+    font-size:1.45rem!important;
+    line-height:1!important;
+  }
+
+  .case-stats-pair {
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+    margin-top:12px!important;
+  }
+  .case-stats-pair > div {
+    min-height:0!important;
+    padding:12px 10px!important;
+    border-radius:12px!important;
+  }
+  .case-stats-pair strong {
+    font-size:1.7rem!important;
+    line-height:1!important;
+  }
+  .case-stats-pair span {
+    margin-top:5px!important;
+    font-size:.64rem!important;
+    line-height:1.4!important;
+  }
+
+  .case-detail {
+    padding:17px 17px 19px!important;
+    gap:0!important;
+  }
+  .case-detail-block {
+    padding:0 0 13px!important;
+    margin:0 0 13px!important;
+  }
+  .case-detail-block:last-child {
+    padding:0!important;margin:0!important;
+  }
+  .case-detail-block p,.case-detail-block ul {
+    font-size:.76rem!important;
+    line-height:1.62!important;
+  }
+  .case-detail-block ul { gap:7px!important; }
+  .case-disclaimer { margin-top:13px!important; }
+}
+</style>
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
