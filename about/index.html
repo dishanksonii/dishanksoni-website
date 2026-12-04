@@ -398,6 +398,46 @@ footer {
 }
 @media(prefers-reduced-motion:reduce) { html{scroll-behavior:auto!important;} }
 </style>
+<style id="apple-motion-system">
+/* A quiet, editorial motion language for the personal profile. */
+@media(prefers-reduced-motion:no-preference) {
+  .hero.motion-system-ready .motion-sequence-item {
+    opacity:0!important;
+    transform:translate3d(0,22px,0)!important;
+    transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)!important;
+    transition-delay:var(--motion-delay,0ms)!important;
+    will-change:opacity,transform;
+  }
+  .hero.motion-system-in .motion-sequence-item {
+    opacity:1!important;transform:translate3d(0,0,0)!important;
+  }
+  .motion-reveal {
+    opacity:0!important;
+    transform:translate3d(0,22px,0)!important;
+    transition:opacity .78s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)!important;
+    transition-delay:var(--motion-delay,0ms)!important;
+    will-change:opacity,transform;
+  }
+  .motion-reveal.motion-visible {
+    opacity:1!important;transform:translate3d(0,0,0)!important;will-change:auto;
+  }
+  .value-card,.interest,.focus-card,.closing-panel,.button {
+    transition:transform .38s cubic-bezier(.2,.7,.2,1),
+      border-color .3s ease,background-color .3s ease!important;
+  }
+  .value-card:hover,.interest:hover {
+    transform:translateY(-4px)!important;
+    border-color:rgba(199,243,107,.28)!important;
+  }
+  .button:hover { transform:translateY(-2px)!important; }
+  .nav-links a,.footer-links a {
+    transition:color .22s ease!important;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation:none!important;transition:none!important;scroll-behavior:auto!important; }
+}
+</style>
 </head>
 <body>
   <header class="topbar">
@@ -508,5 +548,50 @@ footer {
       <div class="footer-links"><a href="/">Home</a><a href="/#case-studies">Case studies</a><a href="/#contact">Contact</a></div>
     </div>
   </footer>
+<script id="apple-motion-controller">
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+
+  const hero = document.querySelector('.hero');
+  if (hero) {
+    const heroItems = [
+      hero.querySelector(':scope > div:first-child'),
+      hero.querySelector('.portrait-card')
+    ].filter(Boolean);
+    heroItems.forEach((node,index) => {
+      node.classList.add('motion-sequence-item');
+      node.style.setProperty('--motion-delay',`${index*150}ms`);
+    });
+    hero.classList.add('motion-system-ready');
+    requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add('motion-system-in')));
+  }
+
+  if (!('IntersectionObserver' in window)) return;
+  const groups = [
+    ['.section-heading',0],
+    ['.focus-card,.value-card,.interest',85],
+    ['.copy-grid > *, .closing-panel',100],
+    ['.footer',0]
+  ];
+  const nodes = [];
+  groups.forEach(([selector,stagger]) => {
+    document.querySelectorAll(selector).forEach((node,index) => {
+      if (nodes.includes(node)) return;
+      node.classList.add('motion-reveal');
+      node.style.setProperty('--motion-delay',`${Math.min(index*stagger,300)}ms`);
+      nodes.push(node);
+    });
+  });
+  const observer = new IntersectionObserver((entries,obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('motion-visible');
+      obs.unobserve(entry.target);
+    });
+  },{threshold:.08,rootMargin:'0px 0px -5% 0px'});
+  nodes.forEach(node => observer.observe(node));
+})();
+</script>
 </body>
 </html>
