@@ -2378,6 +2378,305 @@ footer {
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto!important; } }
 </style>
+<style id="case-studies-reference-theme">
+/* Case-study design adapted from the supplied HTML: structured cards, clear metrics and quiet lime accents. */
+.case-section {
+  background:#080b10!important;
+  border-top:1px solid rgba(214,226,241,.12)!important;
+}
+.case-section > .container {
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  gap:18px!important;
+  align-items:stretch!important;
+}
+.case-section > .container > .section-heading,
+.case-section > .container > .case-disclaimer {
+  grid-column:1/-1!important;
+}
+.case-section .section-heading {
+  max-width:780px!important;
+  margin-bottom:26px!important;
+}
+.case-section .section-heading h2 {
+  margin:17px 0 15px!important;
+  font-size:clamp(2.1rem,4.5vw,3.3rem)!important;
+  line-height:1.08!important;
+  letter-spacing:-.055em!important;
+  font-weight:650!important;
+}
+.case-section .section-heading p {
+  max-width:690px!important;
+  color:#a4afbd!important;
+  font-size:1rem!important;
+}
+
+/* Three equal-height cards, matching the supplied reference layout. */
+.case-study-card {
+  position:relative!important;
+  display:flex!important;
+  flex-direction:column!important;
+  min-width:0!important;
+  min-height:100%!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  border:1px solid rgba(214,226,241,.16)!important;
+  border-radius:22px!important;
+  background:linear-gradient(155deg,rgba(23,32,46,.96),rgba(11,16,24,.98))!important;
+  box-shadow:0 18px 52px rgba(0,0,0,.18)!important;
+  transform:none!important;
+  isolation:isolate!important;
+}
+.case-study-card::before,.case-study-card::after,.case-study-card .prism-rim {
+  display:none!important;
+}
+.case-study-card:hover {
+  transform:translateY(-3px)!important;
+  border-color:rgba(199,243,107,.34)!important;
+  box-shadow:0 22px 58px rgba(0,0,0,.24)!important;
+}
+
+/* Category and timeframe. */
+.case-topline {
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  flex-wrap:wrap!important;
+  gap:10px!important;
+  padding:25px 24px 18px!important;
+  margin:0!important;
+  border-bottom:1px solid rgba(214,226,241,.12)!important;
+}
+.case-topline::after { display:none!important; }
+.case-tag {
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:8px!important;
+  margin:0!important;
+  color:#c7f36b!important;
+  font-size:.68rem!important;
+  font-weight:800!important;
+  letter-spacing:.12em!important;
+  line-height:1.45!important;
+  text-transform:uppercase!important;
+}
+.case-tag::before {
+  content:""!important;
+  display:inline-block!important;
+  flex:0 0 6px!important;
+  width:6px!important;height:6px!important;
+  border-radius:50%!important;background:#c7f36b!important;
+}
+.case-period {
+  color:#a4afbd!important;
+  font-size:.72rem!important;
+  font-weight:600!important;
+  white-space:nowrap!important;
+}
+
+/* Client name and results are grouped as the card's visual headline. */
+.case-layout {
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  flex:1!important;
+  min-width:0!important;
+  gap:0!important;
+}
+.case-result {
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  min-width:0!important;
+  padding:22px 24px 22px!important;
+  border:0!important;
+  border-bottom:1px solid rgba(214,226,241,.12)!important;
+  border-radius:0!important;
+  background:transparent!important;
+}
+.case-name {
+  color:#f2f5f8!important;
+  font-size:1.32rem!important;
+  font-weight:700!important;
+  line-height:1.2!important;
+  letter-spacing:-.04em!important;
+}
+.case-number {
+  display:block!important;
+  width:100%!important;
+  min-height:94px!important;
+  margin-top:17px!important;
+  padding:15px 13px!important;
+  border:1px solid rgba(199,243,107,.18)!important;
+  border-radius:15px!important;
+  background:rgba(199,243,107,.055)!important;
+  color:#c7f36b!important;
+  font-size:clamp(2rem,3vw,2.55rem)!important;
+  font-weight:760!important;
+  line-height:1.05!important;
+  letter-spacing:-.055em!important;
+  white-space:normal!important;
+  text-shadow:none!important;
+  background-clip:border-box!important;
+  -webkit-background-clip:border-box!important;
+}
+.case-metric-label {
+  margin-top:8px!important;
+  color:#c0c9d4!important;
+  font-size:.72rem!important;
+  font-weight:650!important;
+  line-height:1.4!important;
+}
+.case-result p {
+  max-width:none!important;
+  margin:17px 0 0!important;
+  color:#a4afbd!important;
+  font-size:.82rem!important;
+  line-height:1.7!important;
+}
+.case-secondary {
+  display:block!important;
+  margin:11px 0 0!important;
+  padding:13px 14px!important;
+  border:1px solid rgba(199,243,107,.16)!important;
+  border-radius:13px!important;
+  background:rgba(199,243,107,.045)!important;
+  color:#c0c9d4!important;
+  font-size:.75rem!important;
+  line-height:1.5!important;
+}
+.case-secondary strong {
+  color:#c7f36b!important;
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+  font-size:1.8rem!important;
+  font-weight:760!important;
+  letter-spacing:-.055em!important;
+}
+
+/* The Elate metrics retain their paired, tile-based treatment. */
+.case-stats-pair {
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:9px!important;
+  margin-top:17px!important;
+}
+.case-stats-pair>div {
+  min-width:0!important;
+  min-height:94px!important;
+  padding:15px 12px!important;
+  border:1px solid rgba(199,243,107,.17)!important;
+  border-radius:15px!important;
+  background:rgba(199,243,107,.055)!important;
+  box-shadow:none!important;
+}
+.case-stats-pair strong {
+  display:block!important;
+  color:#c7f36b!important;
+  font-size:clamp(1.55rem,2.4vw,2rem)!important;
+  font-weight:760!important;
+  line-height:1.05!important;
+  letter-spacing:-.055em!important;
+  white-space:nowrap!important;
+  text-shadow:none!important;
+  background:none!important;
+  -webkit-background-clip:border-box!important;
+}
+.case-stats-pair span {
+  display:block!important;
+  margin-top:8px!important;
+  color:#c0c9b8!important;
+  font-size:.68rem!important;
+  line-height:1.4!important;
+}
+.case-secondary:not(:has(strong)) {
+  border:0!important;
+  padding:0!important;
+  background:transparent!important;
+  color:#a4afbd!important;
+}
+
+/* Challenge and approach content mirrors the reference card's clear reading order. */
+.case-detail {
+  display:flex!important;
+  flex-direction:column!important;
+  align-content:start!important;
+  flex:1!important;
+  gap:0!important;
+  padding:22px 24px 24px!important;
+}
+.case-detail-block {
+  min-width:0!important;
+  padding:0 0 17px!important;
+  margin:0 0 17px!important;
+  border:0!important;
+  border-bottom:1px solid rgba(214,226,241,.10)!important;
+}
+.case-detail-block:last-child {
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+}
+.case-detail-block .micro-label {
+  color:#eaf0f6!important;
+  font-size:.75rem!important;
+  font-weight:780!important;
+  letter-spacing:.08em!important;
+  text-transform:uppercase!important;
+}
+.case-detail-block p {
+  margin:8px 0 0!important;
+  color:#a4afbd!important;
+  font-size:.8rem!important;
+  line-height:1.7!important;
+}
+.case-detail-block ul {
+  display:grid!important;
+  gap:9px!important;
+  margin:11px 0 0!important;
+  padding:0!important;
+  list-style:none!important;
+  color:#c0c9d4!important;
+  font-size:.78rem!important;
+  line-height:1.55!important;
+}
+.case-detail-block li {
+  position:relative!important;
+  padding-left:17px!important;
+  color:#c0c9d4!important;
+}
+.case-detail-block li::before {
+  content:"↗"!important;
+  position:absolute!important;
+  left:0!important;
+  color:#c7f36b!important;
+  font-size:.75rem!important;
+}
+.case-detail-block li::marker { color:#c7f36b!important; }
+.case-disclaimer {
+  max-width:930px!important;
+  margin:8px 0 0!important;
+  color:#738091!important;
+  font-size:.74rem!important;
+  line-height:1.65!important;
+}
+
+/* Responsive grids follow the reference: three columns, then two, then one. */
+@media(max-width:1080px) {
+  .case-section>.container { grid-template-columns:repeat(2,minmax(0,1fr))!important; }
+}
+@media(max-width:720px) {
+  .case-section>.container { grid-template-columns:1fr!important; }
+  .case-study-card { border-radius:18px!important; }
+  .case-topline { padding:21px 20px 16px!important; }
+  .case-result { padding:20px!important; }
+  .case-detail { padding:20px!important; }
+  .case-name { font-size:1.25rem!important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .case-study-card { transition:none!important; }
+}
+</style>
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
