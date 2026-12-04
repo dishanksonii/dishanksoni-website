@@ -1923,6 +1923,26 @@ input:focus,select:focus,textarea:focus { box-shadow:none!important; }
 }
 </style>
 
+<style id="closing-cta-minimal">
+.contact-section.closing-cta { padding:84px 0!important; background:#0b0d0f!important; }
+.closing-cta-content {
+  max-width:920px; margin:0 auto; padding:clamp(34px,6vw,64px) clamp(22px,5vw,56px);
+  text-align:center; background:#121619; border:1px solid rgba(225,230,235,.10); border-radius:14px;
+}
+.closing-cta-content h2 {
+  max-width:840px; margin:0 auto 28px; color:#f2f5f8;
+  font:800 clamp(32px,4.5vw,52px)/1.08 'Manrope',sans-serif; letter-spacing:-.055em;
+}
+.closing-cta-content h2 em {
+  color:#c7f36b!important; -webkit-text-fill-color:#c7f36b!important; font-style:italic;
+}
+.closing-cta-content .btn { display:inline-flex; align-items:center; justify-content:center; gap:10px; }
+.closing-cta-content .btn svg { width:16px;height:16px; }
+@media(max-width:700px) {
+  .contact-section.closing-cta { padding:54px 0!important; }
+  .closing-cta-content { padding:34px 22px; }
+}
+</style>
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
@@ -2120,32 +2140,21 @@ input:focus,select:focus,textarea:focus { box-shadow:none!important; }
 
     <section class="section faq-section" id="faq">
       <div class="container faq-grid">
-        <div class="faq-intro"><span class="eyebrow">Questions, answered</span><h2>Before we build anything.</h2><p>Here are a few things recruitment agency owners commonly want to understand about the system.</p></div>
+        <div class="faq-intro"><span class="eyebrow">FAQ</span><h2>Before you book.</h2></div>
         <div class="faq-list">
-          <details><summary>What exactly do you build?</summary><p>We build a done-for-you client acquisition system for recruitment agencies. It connects hiring-intent research, company and decision-maker identification, AI-assisted personalisation, outreach workflows, and response tracking.</p></details>
-          <details><summary>Do you provide recruitment candidates?</summary><p>No. This service focuses on helping recruitment agencies find and approach potential hiring-company clients. It is not a candidate sourcing service or CV database.</p></details>
-          <details><summary>Do you guarantee booked meetings or new clients?</summary><p>No fixed number of meetings or signed clients is guaranteed. The objective is to build a structured process for identifying relevant prospects and starting conversations. Outcomes also depend on targeting, market conditions, messaging, deliverability, and sales execution.</p></details>
-          <details><summary>Which recruitment agencies can use this?</summary><p>It is designed for specialist agencies with a defined industry, role, or candidate specialisation. The targeting can be configured for different recruitment markets based on your ideal client profile.</p></details>
-          <details><summary>Do you work with agencies in the UK and USA?</summary><p>Yes. The system can be scoped for agencies targeting companies in the UK and USA.</p></details>
-          <details><summary>Do I need technical knowledge?</summary><p>No. The implementation is done for your agency. We configure the agreed workflows and explain how to use and manage them.</p></details>
-          <details><summary>Do you provide candidates?</summary><p>No. The focus is helping recruitment agencies win employer relationships and start conversations with companies that need the talent they specialise in. It is not a candidate sourcing or CV database service.</p></details>
-          <details><summary>How long does implementation take?</summary><p>The timeline depends on the targeting, data sources, integrations, and agreed scope. We confirm the implementation plan before work begins.</p></details>
+          <details><summary>What counts as a qualified call?</summary><p>Before we start, we agree the types of companies, decision-makers, hiring needs and other fit criteria that matter to your agency. A call is chargeable only when it meets those agreed criteria and the prospect attends.</p></details>
+          <details><summary>Do I pay for a lead or a booked meeting?</summary><p>Neither. You pay the agreed fee only for a qualified call that is booked and attended. You are not paying for contact details, email sends or meetings where the prospect does not show.</p></details>
+          <details><summary>What do you need from my agency?</summary><p>We need to understand your specialist roles, sectors, locations, ideal clients, capacity and the type of work you want. We use that to define the target list and qualification rules before sending anything.</p></details>
+          <details><summary>Can you guarantee a certain number of calls?</summary><p>We don't promise a number before understanding your market, offer and target criteria. The performance-based model means the fee is tied to qualified calls that actually attend, rather than activity or unverified leads.</p></details>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
+    <section class="contact-section closing-cta" id="contact">
       <div class="container">
-        <div class="contact-panel">
-          <div><span class="eyebrow">Start a conversation</span><h2>Let’s find your next client conversation.</h2><p>Tell me about your recruitment specialisation, the clients you want to reach, and the hiring problems you help solve. We can discuss whether a pain-point-led acquisition system makes sense for your agency.</p></div>
-          <form class="lead-form" id="preview-form">
-            <label>Your name<input name="name" type="text" placeholder="Jane Smith" required></label>
-            <label>Work email<input name="email" type="email" placeholder="jane@youragency.com" required></label>
-            <label>Agency website <span class="optional">(optional)</span><input name="website" type="url" placeholder="https://youragency.com"></label>
-            <label>What do you specialise in?<select name="specialisation" required><option value="" disabled selected>Select your recruitment niche</option><option>Technology / IT</option><option>Finance / Accounting</option><option>Healthcare</option><option>Engineering / Manufacturing</option><option>Executive search</option><option>Other specialist recruitment</option></select></label>
-            <button class="btn" type="submit">Discuss my agency <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-            <p class="contact-small" id="form-status">Preview form only. Connect it to your preferred form, calendar, or CRM before publishing.</p>
-          </form>
+        <div class="closing-cta-content">
+          <h2>Qualified sales calls for your recruitment agency. <em>Pay only when they show up.</em></h2>
+          <a class="btn" href="https://calendly.com/your-booking-link" target="_blank" rel="noopener noreferrer">Book a call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </section>
@@ -2263,13 +2272,8 @@ input:focus,select:focus,textarea:focus { box-shadow:none!important; }
     })();
   </script>
 
-  <script>
-    document.getElementById('preview-form').addEventListener('submit', function (event) {
-      event.preventDefault();
-      document.getElementById('form-status').textContent = 'Thanks — this is a visual preview. Connect a form endpoint, calendar, or CRM to receive real submissions.';
-    });
-  </script>
-  <footer><div class="container footer-inner"><div><div class="footer-brand">DISHANK SONI</div><div class="footer-tag">Client acquisition systems for specialist recruitment agencies</div></div><div class="footer-links"><a href="/about/">About</a><a href="#case-studies">Case studies</a><a href="#fit">Who it's for</a><a href="#faq">FAQ</a></div><div class="footer-copy">© 2026 Dishank Soni. All rights reserved.</div></div></footer>
+
+  <footer><div class="container footer-inner"><div><div class="footer-brand">© 2026 Dishank Soni</div><div class="footer-tag">Performance-based client acquisition for recruitment agencies</div></div></div></footer>
 
 <script id="obsidian-premium-motion">
 (() => {
