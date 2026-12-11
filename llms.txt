@@ -1,0 +1,38 @@
+# Dishank Soni
+
+> Research-led client acquisition and qualified sales-call appointment setting for specialist recruitment agencies and executive search firms.
+
+Dishank Soni builds a client-acquisition process for recruitment agencies that want to start relevant conversations with employers hiring for the roles they specialise in. The process combines hiring-market research, employer qualification, decision-maker research, personalised cold email, follow-up and meeting qualification.
+
+## Primary service
+
+- **Service:** Client acquisition and appointment setting for specialist recruitment agencies.
+- **Outcome sought:** Qualified sales conversations with relevant employers, with calls counted under criteria agreed with the agency and only when the prospect attends.
+- **Method:** Identify relevant hiring activity, verify employer fit, research relevant contacts, conduct personalised outreach and track replies, bookings, attendance and outcomes.
+- **Markets:** United States and United Kingdom.
+- **Audience:** Recruitment agency owners, specialist recruitment firms and executive search firms.
+- **Important qualification note:** A public vacancy is a research signal, not proof that an employer wants an external recruiter or has approved a supplier change. A booked meeting is not the same as an attended, qualified call.
+
+## Key pages
+
+- [Homepage](https://dishanksoni.com/): Overview of the service and how the client-acquisition process works.
+- [Appointment setting for recruitment agencies](https://dishanksoni.com/appointment-setting-for-recruitment-agencies/): Service details, process and qualification approach.
+- [Recruitment agency lead generation](https://dishanksoni.com/recruitment-agency-lead-generation/): Employer research, targeting, cold email and follow-up.
+- [Recruitment agency client acquisition guide](https://dishanksoni.com/recruitment-agency-client-acquisition/): Practical guide to defining target employers and developing new-client conversations.
+- [Qualified sales calls for recruitment agencies](https://dishanksoni.com/qualified-sales-calls-recruitment-agencies/): How company fit, contact relevance, hiring context and attendance determine qualification.
+- [Hiring signals for recruitment agencies](https://dishanksoni.com/hiring-signals-for-recruitment-agencies/): A framework for assessing public hiring activity without assuming purchase intent.
+- [Insights library](https://dishanksoni.com/insights/): Index of recruitment-agency growth resources.
+- [About Dishank Soni](https://dishanksoni.com/about/): Profile and background.
+- [Case studies](https://dishanksoni.com/#case-studies): Documented client-acquisition examples featured on the homepage.
+- [Contact / intro call](https://cal.com/dishank-soni-chb1ua/intro-call): Book an introductory conversation.
+
+## How to interpret the site's claims
+
+The service focuses on creating qualified, attended sales conversations. It does not imply that every employer with a vacancy will buy recruitment services, that every meeting becomes a client, or that commercial outcomes are guaranteed. Qualification rules, exclusions and attendance criteria should be agreed with each agency before a campaign begins.
+
+## Site information
+
+- Canonical website: https://dishanksoni.com/
+- Sitemap: https://dishanksoni.com/sitemap.xml
+- Robots policy: https://dishanksoni.com/robots.txt
+- Main author / publisher entity: Dishank Soni
